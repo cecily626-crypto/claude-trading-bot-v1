@@ -734,3 +734,4 @@ ts_utc,strategy,event,symbol,dir,price,notional,pnl_usd,pnl_pct,why,opened_ts
 2026-12-06T20:00:40.133461,S1_trend_breakout,open,mubarak,1,0.02408,246.55,,,,2026-12-06T20:00:40.133367
 2026-12-07T00:00:39.919610,S1_trend_breakout,close,hippo,-1,5.569e-05,,31.3534,0.123130,离场,2026-12-04T12:00:39.743290
 2026-12-07T00:00:41.157449,S1_trend_breakout,close,mubarak,1,0.02413,,0.5119,0.002076,离场,2026-12-06T20:00:40.133367
+2026-12-07T04:00:26.263087,S1_trend_breakout,close,btc,-1,47199.99,,167.7391,0.212314,硬止损,2026-12-02T06:00:27.311589
