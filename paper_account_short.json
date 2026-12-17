@@ -256,13 +256,6 @@
   "log": [
     {
       "ev": "skip",
-      "sym": "doge",
-      "dir": -1,
-      "why": "paused",
-      "ts": "2026-12-16T23:10:40.669082"
-    },
-    {
-      "ev": "skip",
       "sym": "popcat",
       "dir": -1,
       "why": "paused",
@@ -5853,6 +5846,13 @@
       "dir": -1,
       "why": "paused",
       "ts": "2026-12-17T16:45:53.132770"
+    },
+    {
+      "ev": "skip",
+      "sym": "goatseus",
+      "dir": -1,
+      "why": "paused",
+      "ts": "2026-12-17T16:50:53.377615"
     }
   ],
   "pending_msgs": [],
