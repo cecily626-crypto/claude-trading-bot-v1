@@ -256,13 +256,6 @@
   "log": [
     {
       "ev": "skip",
-      "sym": "goatseus",
-      "dir": -1,
-      "why": "paused",
-      "ts": "2026-12-17T01:50:53.673278"
-    },
-    {
-      "ev": "skip",
       "sym": "doge",
       "dir": -1,
       "why": "paused",
@@ -5853,12 +5846,19 @@
       "dir": -1,
       "why": "paused",
       "ts": "2026-12-18T19:55:54.708899"
+    },
+    {
+      "ev": "skip",
+      "sym": "btc",
+      "dir": -1,
+      "why": "paused",
+      "ts": "2026-12-20T00:00:58.994193"
     }
   ],
   "pending_msgs": [],
-  "last_report": "2026-12-19",
+  "last_report": "2026-12-20",
   "day_anchor": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "eq": 1966.7687153601435
   },
   "fuse_until": "2026-07-15T16:00:43.914194",
