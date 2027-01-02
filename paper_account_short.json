@@ -256,20 +256,6 @@
   "log": [
     {
       "ev": "skip",
-      "sym": "fartcoin",
-      "dir": -1,
-      "why": "paused",
-      "ts": "2027-01-01T01:45:45.656458"
-    },
-    {
-      "ev": "skip",
-      "sym": "useless",
-      "dir": -1,
-      "why": "paused",
-      "ts": "2027-01-01T01:45:50.722855"
-    },
-    {
-      "ev": "skip",
       "sym": "shib",
       "dir": -1,
       "why": "paused",
@@ -5853,12 +5839,26 @@
       "dir": -1,
       "why": "paused",
       "ts": "2027-01-01T23:55:41.252488"
+    },
+    {
+      "ev": "skip",
+      "sym": "shib",
+      "dir": -1,
+      "why": "paused",
+      "ts": "2027-01-02T00:00:41.803282"
+    },
+    {
+      "ev": "skip",
+      "sym": "pepe",
+      "dir": -1,
+      "why": "paused",
+      "ts": "2027-01-02T00:00:42.241297"
     }
   ],
   "pending_msgs": [],
-  "last_report": "2027-01-01",
+  "last_report": "2027-01-02",
   "day_anchor": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "eq": 1966.7687153601435
   },
   "fuse_until": "2026-07-15T16:00:43.914194",
